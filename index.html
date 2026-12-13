@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Type &amp; Tamarind — Design Studio</title>
+  <meta name="description" content="Type &amp; Tamarind — Structured type. Tangy storytelling." />
+  <meta property="og:title" content="Type &amp; Tamarind — Design Studio" />
+  <meta property="og:description" content="An independent design studio shaping brand identities, tactile packaging, and cultural campaigns." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='7' fill='%233D151B'/%3E%3Cpath d='M9 11H22M15.5 11V26' stroke='%23F6F1E7' stroke-width='2.4' stroke-linecap='square'/%3E%3Cpath d='M21 18.5C23.5 16 27 17 27 20C27 23 23.5 25.5 19.5 24.8' stroke='%23D9532F' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='26' cy='12' r='1.9' fill='%23D9532F'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Type & Tamarind">
+        <svg class="brand-mark" viewBox="0 0 36 36" width="28" height="28" aria-hidden="true">
+          <rect width="36" height="36" rx="7" fill="#3D151B" />
+          <path d="M9 11H22M15.5 11V26" stroke="#F6F1E7" stroke-width="2.2" stroke-linecap="square" />
+          <path d="M21 18.5C23.5 16 27 17 27 20C27 23 23.5 25.5 19.5 24.8" stroke="#D9532F" stroke-width="2.2" stroke-linecap="round" fill="none" />
+          <circle cx="26" cy="12" r="1.8" fill="#D9532F" />
+        </svg>
+        <span class="brand-name">Type &amp; Tamarind</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Minimal Editorial Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title">
+          Structured type.<br />
+          <em>Tangy</em> storytelling.
+        </h1>
+        <p class="hero-sub">
+          An independent design studio shaping brand identities, tactile packaging, and cultural campaigns.
+        </p>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="work" id="work">
+      <div class="container">
+        <div class="work-bar">
+          <span class="mono section-label">Selected Work</span>
+          <div class="filters" role="tablist" aria-label="Filter projects">
+            <button class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-tab" data-filter="identity" role="tab" aria-selected="false">Identity</button>
+            <button class="filter-tab" data-filter="packaging" role="tab" aria-selected="false">Packaging</button>
+            <button class="filter-tab" data-filter="social" role="tab" aria-selected="false">Events &amp; Social</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Quiet Studio Overview -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="mono section-label">Practice</span>
+          <h2 class="about-heading">Disciplined grids meet cultural warmth.</h2>
+        </div>
+        <div class="about-details">
+          <p>
+            From bilingual storefronts and die-cut takeaway packaging to gallery-grade identity manuals, we build visual systems designed to hold their own in the real world.
+          </p>
+          <div class="services-row mono">
+            <span>Brand Identity</span>
+            <span>Packaging &amp; Print</span>
+            <span>Social &amp; Events</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div>
+        <span class="mono footer-label">Inquiries</span>
+        <button class="email-link" id="copyEmailBtn" data-email="typetamarind@gmail.com" title="Copy studio email">
+          typetamarind@gmail.com
+        </button>
+        <p class="footer-note mono">Brand Identity · Packaging · Visual Systems</p>
+      </div>
+      <div class="footer-right mono">
+        <span>@typeandtamarind</span>
+        <span>© 2026 Type &amp; Tamarind</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Page Structured Case Study View -->
+  <article class="case-view" id="caseView" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+    <div class="case-bar">
+      <div class="container case-bar-inner">
+        <button class="back-btn mono" id="closeCaseBtn">← Back to Work</button>
+        <span class="mono case-bar-title" id="caseBarMeta">01 / CRUMB CULTURE</span>
+        <div class="case-bar-arrows">
+          <button class="arrow-btn mono edit-toggle-btn" id="editModeBtn" aria-pressed="false">Edit Photos</button>
+          <button class="arrow-btn mono" id="prevCaseBtn" aria-label="Previous project">← Prev</button>
+          <button class="arrow-btn mono" id="nextCaseBtn" aria-label="Next project">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="edit-strip" id="editStrip" hidden>
+      <div class="container edit-strip-inner">
+        <span class="mono edit-hint">Edit Mode · Drag sections or photos to reorder · + to add · − to remove</span>
+        <div class="edit-strip-actions">
+          <button class="strip-btn mono" id="exportDataBtn">Save data.js</button>
+          <button class="strip-btn mono" id="resetProjectBtn">Reset Project</button>
+        </div>
+      </div>
+    </div>
+
+    <input type="file" id="photoFileInput" accept="image/*" multiple hidden />
+
+    <div class="case-scroll" id="caseScroll">
+      <div class="container case-container">
+        <header class="case-header">
+          <h1 class="case-title" id="caseTitle">Client</h1>
+          <p class="case-summary" id="caseSummary"></p>
+          <dl class="case-meta-grid" id="caseMeta"></dl>
+        </header>
+
+        <figure class="case-cover">
+          <img id="caseCoverImg" src="" alt="" />
+        </figure>
+
+        <div class="case-chapters" id="caseChapters"></div>
+
+        <section class="case-specs" aria-label="System Specifications">
+          <div class="spec-col">
+            <span class="mono spec-label">Palette</span>
+            <div class="spec-swatches" id="casePalette"></div>
+          </div>
+          <div class="spec-col">
+            <span class="mono spec-label">Typography</span>
+            <p class="spec-type" id="caseTypography"></p>
+          </div>
+        </section>
+
+        <nav class="case-next-nav" aria-label="Case study pagination">
+          <button class="next-case-btn" id="footerPrevBtn">
+            <span class="mono">← Previous</span>
+            <strong id="footerPrevName"></strong>
+          </button>
+          <button class="next-case-btn is-right" id="footerNextBtn">
+            <span class="mono">Next Case Study →</span>
+            <strong id="footerNextName"></strong>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </article>
+
+  <!-- Minimal Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image zoom" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <figure class="lightbox-fig">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <div class="toast mono" id="toast" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
