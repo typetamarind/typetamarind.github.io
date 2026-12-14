@@ -477,6 +477,58 @@ window.TT_PORTFOLIO = {
           ]
         }
       ]
+    },
+    {
+      "id": "pearl-garden",
+      "index": "06",
+      "client": "Pearl Garden",
+      "discipline": "Identity & OOH Print",
+      "category": "identity",
+      "sector": "Real Estate & Residential",
+      "summary": "Large-format outdoor hoarding and visual communication for Pearl Gardens by Mansarovar Group—pairing midnight-indigo wave textures, gold emblem work, and high-contrast spatial typography.",
+      "meta": [
+        {
+          "label": "Client",
+          "value": "Pearl Gardens (Mansarovar Group)"
+        },
+        {
+          "label": "Sector",
+          "value": "Residential Real Estate"
+        },
+        {
+          "label": "Scope",
+          "value": "OOH Hoarding, Visual System"
+        },
+        {
+          "label": "Deliverables",
+          "value": "Large-Format Site Banner"
+        }
+      ],
+      "coverImage": "assets/pearl-garden/pearl-banner.jpg",
+      "coverAlt": "Pearl Gardens 3BHK luxurious homes outdoor hoarding banner for Vasai West",
+      "coverFit": "contain",
+      "coverBg": "#1E164B",
+      "palette": [
+        "#1E164B",
+        "#C69838",
+        "#EEEDF0",
+        "#FFFFFF"
+      ],
+      "typography": "Geometric Sans Display · Clean Tracked Subheadings",
+      "chapters": [
+        {
+          "number": "01",
+          "title": "Hoarding Layout & Visual System",
+          "text": "Built to command attention at street scale in Vasai West, the banner pairs deep midnight-indigo wave textures and warm gold emblem detailing with crisp architectural interior photography, three-column pacing, and clear MahaRERA compliance.",
+          "media": [
+            {
+              "src": "assets/pearl-garden/pearl-banner.jpg",
+              "caption": "Full-scale outdoor site hoarding for 3BHK residences in Vasai West.",
+              "layout": "full"
+            }
+          ]
+        }
+      ]
     }
   ]
 };

@@ -236,7 +236,7 @@
       .map(
         (p) => `
       <article class="project-card" tabindex="0" role="button" aria-label="View ${p.client} case study" data-id="${p.id}">
-        <div class="card-frame">
+        <div class="card-frame ${p.coverFit === "contain" ? "is-contain" : ""}" ${p.coverBg ? `style="background:${p.coverBg}"` : ""}>
           <img src="${p.coverImage}" alt="${p.coverAlt}" loading="lazy" />
         </div>
         <div class="card-info">
