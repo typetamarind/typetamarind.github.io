@@ -46,8 +46,6 @@
   const caseCoverImg = document.getElementById("caseCoverImg");
   const caseCoverFig = caseCoverImg.closest(".case-cover");
   const caseChapters = document.getElementById("caseChapters");
-  const casePalette = document.getElementById("casePalette");
-  const caseTypography = document.getElementById("caseTypography");
   const footerPrevName = document.getElementById("footerPrevName");
   const footerNextName = document.getElementById("footerNextName");
 
@@ -567,19 +565,6 @@
         });
       });
     }
-
-    casePalette.innerHTML = p.palette
-      .map(
-        (hex) => `
-      <span class="swatch">
-        <span class="swatch-chip" style="background:${hex}"></span>
-        ${hex}
-      </span>
-    `
-      )
-      .join("");
-
-    caseTypography.textContent = p.typography;
   }
 
   function openCase(id, pushHash = true) {

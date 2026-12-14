@@ -550,53 +550,11 @@ button {
   color: var(--muted);
 }
 
-/* Specs Strip */
-.case-specs {
-  margin-top: 64px;
-  padding: 28px 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 32px;
-}
-
-.spec-label {
-  display: block;
-  color: var(--muted);
-  margin-bottom: 12px;
-}
-
-.spec-swatches {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-}
-
-.swatch {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--mono);
-  font-size: 0.74rem;
-}
-
-.swatch-chip {
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  border: 1px solid rgba(0, 0, 0, 0.16);
-}
-
-.spec-type {
-  margin: 0;
-  font-size: 0.94rem;
-  color: var(--ink);
-}
-
 /* Next / Prev Case Nav */
 .case-next-nav {
-  margin-top: 48px;
+  margin-top: 64px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
   display: flex;
   justify-content: space-between;
   gap: 24px;
@@ -944,8 +902,7 @@ button {
   .projects-grid,
   .about-grid,
   .chapter-head,
-  .chapter-media,
-  .case-specs {
+  .chapter-media {
     grid-template-columns: 1fr;
   }
 
