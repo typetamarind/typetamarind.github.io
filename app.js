@@ -88,9 +88,12 @@
   function applyOverrides(map) {
     if (!map || typeof map !== "object") return;
     overrides = map;
-    projects = DEFAULT_PROJECTS.map((def) =>
-      overrides[def.id] ? JSON.parse(JSON.stringify(overrides[def.id])) : JSON.parse(JSON.stringify(def))
-    );
+    projects = DEFAULT_PROJECTS.map((def) => {
+      if (!overrides[def.id]) return JSON.parse(JSON.stringify(def));
+      const copy = JSON.parse(JSON.stringify(overrides[def.id]));
+      copy.index = def.index;
+      return copy;
+    });
   }
 
   async function loadSavedProjects() {
